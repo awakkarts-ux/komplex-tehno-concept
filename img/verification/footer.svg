@@ -1,0 +1,32 @@
+<svg width="48" height="44" viewBox="0 0 48 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="paint0_linear_0_1" x1="20.1893" y1="11.04" x2="33.764" y2="25.4355" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B2E12" />
+      <stop offset="0.28" stop-color="#A64A06" />
+      <stop offset="0.66" stop-color="#C7660B" />
+      <stop offset="1" stop-color="#E57A19" />
+    </linearGradient>
+    <linearGradient id="paint1_linear_0_1" x1="22.1695" y1="12.96" x2="29.5456" y2="25.0393" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B85606" />
+      <stop offset="0.68" stop-color="#DF6C09" />
+      <stop offset="1" stop-color="#EC801B" />
+    </linearGradient>
+    <linearGradient id="paint2_linear_0_1" x1="19.8" y1="27.324" x2="23.5051" y2="33.5374" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FB9B35" stop-opacity="0.08" />
+      <stop offset="0.6" stop-color="#F69B37" />
+      <stop offset="1" stop-color="#EF8A27" stop-opacity="0.45" />
+    </linearGradient>
+    <clipPath id="clip0_0_1">
+      <rect width="48" height="43.32" fill="white" />
+    </clipPath>
+  </defs>
+  <g id="Mark">
+    <g id="ÐÐ¾Ð³Ð¾ÑÐ¸Ð¿ Â· Ð²ÐµÐºÑÐ¾Ñ" clip-path="url(#clip0_0_1)">
+      <path id="Vector" d="M40.44 7.79999C42.72 4.67999 40.92 0.599988 37.2 0.119988C32.88 -0.480012 27.12 1.19999 21.72 2.27999C12.12 4.19999 2.16002 8.15999 2.04002 17.16C-2.75998 26.16 0.720017 32.64 10.44 35.28C17.4 37.2 26.76 38.76 32.52 37.92L29.88 34.56C25.68 36.12 20.52 37.56 15 36C7.32002 33.72 2.28002 25.32 1.80002 17.4C4.20002 10.32 13.08 4.79999 22.08 2.37599C25.08 2.51999 28.2 2.87999 30.48 3.35999C34.08 4.07999 38.52 5.75999 40.44 7.79999Z" fill="white" stroke-width="0.054" stroke="white" />
+      <path id="Vector_2" d="M15.36 5.52C18.12 4.8 25.32 5.04 30.72 5.76C40.68 6.48 48 11.16 48 17.28C48.24 26.04 42.72 33.6 31.44 38.88C25.68 41.52 18.12 43.2 11.28 43.2C7.43999 43.08 5.27999 39.12 7.67999 35.64C8.27999 37.2 10.32 38.52 13.08 39.72C18 41.88 24.72 41.52 31.08 39C41.88 33.24 49.2 25.92 46.2 19.56C44.28 13.8 37.92 7.56 30.96 5.88C26.16 6 21.6 7.2 18.12 8.88L15.36 5.52Z" fill="white" stroke-width="0.054" stroke="white" />
+      <path id="Vector_3" d="M22.92 11.04C22.956 13.92 21.936 16.68 20.52 19.2C19.02 21.888 18.12 24.048 18.42 26.556C18.768 29.664 21.336 31.92 24.42 31.92C27.708 31.92 30.36 29.688 30.528 26.388C30.768 21.912 27.636 15.948 22.92 11.04Z" fill="url(#paint0_linear_0_1)" stroke-width="0.65" stroke="white" />
+      <path id="Vector_4" d="M23.76 12.96C23.712 15.636 22.788 18.24 21.42 20.592C20.1 22.932 19.884 24.936 20.916 26.16C22.02 27.492 24.24 28.104 26.244 27.24C27.9 26.532 28.944 25.116 28.92 23.664C28.86 20.604 26.772 16.2 23.76 12.96Z" fill="url(#paint1_linear_0_1)" />
+      <path id="Vector_5" opacity="0.9" d="M19.8 27.6C21.12 29.64 23.04 30.24 25.2 30C27.12 29.784 28.32 28.908 29.28 27.324C29.1 28.668 27.768 30.672 25.512 31.164C23.328 31.644 20.988 30.684 19.8 27.6Z" fill="url(#paint2_linear_0_1)" />
+    </g>
+  </g>
+</svg>
