@@ -67,3 +67,24 @@
 .vc .btn-tall { width: auto; min-height: 3.25rem; flex-direction: row; align-items: center; gap: .75rem; padding: .625rem .875rem; }
 .vc .btn-tall .ic { align-self: auto; flex: none; }
 .vc .vc-side .btn-tall { width: 100%; min-height: 3.25rem; }
+.vc-table td small { display:block; color:var(--text-2); margin-top:.3rem; max-width:18rem; }
+.vc-device img { mix-blend-mode:multiply; background:white; }
+.km { line-height:1.5; }
+.km .sv2-h1 { font-size:clamp(3rem,4.35vw,5rem); line-height:1.04; }
+.km .sv2-h1 span, .km-row span, .km summary::after { color:var(--accent); }
+.km .vc-equipment img { width:95%; height:24rem; mix-blend-mode:multiply; }
+.km-facts { display:grid; grid-template-columns:1fr 1fr; gap:.625rem; margin:.5rem 0; }
+.km-facts div,.km-row { padding:1.15rem; background:var(--sv-gray); border-radius:var(--r-sm); }
+.km-facts div { font-size:.875rem; color:var(--text-2); }
+.km-facts strong { display:block; font-size:1.2rem; color:var(--text); margin-top:.4rem; }
+.km-row { display:grid; grid-template-columns:3rem 1fr; gap:1rem; margin-top:.75rem; }
+.km-row span { background:white; text-align:center; line-height:3rem; align-self:start; border-radius:var(--r-sm); font-weight:600; }
+.km-row h3 { font-weight:600; line-height:1.35; font-size:1.15rem; }
+.km-row p { margin-top:.45rem; }
+.km details { padding:1.2rem 0; border-bottom:1px solid var(--stroke); }
+.km summary { display:flex; justify-content:space-between; cursor:pointer; font-weight:600; }
+.km summary::after { content:'+'; font-size:1.4rem; line-height:1; }
+.km details[open] summary::after { content:'−'; }
+.km section .btns { margin-top:1.5rem; }
+.km .sv2-h1 { color:var(--text); }
+.km .sv2-h1 span { display:inline; }

@@ -25,6 +25,8 @@
   })();
 </script>
 <link rel="stylesheet" href="css/verification.css">
+<link rel="stylesheet" href="css/vf-period.css">
+<link rel="stylesheet" href="css/vf-node.css">
 </head>
 <body>
 
@@ -135,6 +137,15 @@
         </div>
         <div class="ic-box"><img src="img/svc/icon-service-poverka.svg" alt=""></div>
       </div>
+    </div>
+  </section>
+  <section class="plate vf-equipment" id="instruments">
+    <div class="vf-heading"><p class="hvs__label">Схема узла</p>
+      <div><h2 class="sp-h2">Где находятся <span class="acc">приборы учёта</span></h2>
+      <p class="sv2-p">Наведите на точку или выберите прибор в списке, чтобы увидеть его на схеме.</p></div></div>
+    <div class="vfn">
+      <div class="vfn-map"><div><img src="img/verification/node.svg" alt="Подающий и обратный трубопроводы с приборами учёта"></div></div>
+      <div class="vfn-side"><div class="vfn-options"></div><div class="vfn-info"><p class="sv2-p" aria-live="polite"></p><a href="poverka-catalog.html?type=heat">Найти модель в каталоге <svg class="ic" aria-hidden="true"><use href="#chev2"/></svg></a></div></div>
     </div>
   </section>
   <section class="plate vf-equipment" id="equipment">
@@ -324,5 +335,7 @@
 <script src="js/schemes.js?v=3"></script>
 <script src="js/hvs.js?v=audit-p23-20261121"></script>
 <script src="js/verification.js"></script>
+<script src="js/vf-node.js"></script>
+<script src="js/vf-period.js"></script>
 </body>
 </html>

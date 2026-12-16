@@ -1,0 +1,30 @@
+.vfp {
+  padding: 1.5rem 2rem;
+  background: var(--card);
+  border-radius: var(--r-sm);
+  margin: 1.25rem 0;
+  font-variant-numeric: tabular-nums;
+}
+.vfp-head,.vfp-key {display:flex;align-items:center;justify-content:space-between}
+.vfp-head h3 {margin:0}
+.vfp-head [role=group] {display:flex;background:white;padding:4px;border-radius:var(--r-sm)}
+.vfp-head button {font:inherit;font-weight:600;font-size:max(.94rem,14px);padding:.7em 1.3em;background:none;color:inherit;cursor:pointer;border:0;border-radius:6px}
+.vfp-head button:hover {color:var(--accent)}
+.vfp-head button[aria-pressed=true] {background:var(--accent);color:white}
+.vfp-scale {position:relative;margin:3rem 1.5rem 1.75rem;height:3.25rem;color:var(--text-2);font-size:max(.9rem,14px)}
+.vfp-scale:before,.vfp-line {content:"";position:absolute;inset:0 0 auto;height:3px;background:#c4c6c8}
+.vfp-scale:after {content:"";position:absolute;inset:-.6rem 0 auto;height:.35rem;background:linear-gradient(to right,#afb2b4 1px,transparent 1px) 0 0 / calc(100% / 72) 100%}
+.vfp-line {width:var(--until);background:var(--accent);z-index:1}
+.vfp-line:before,.vfp-line:after {content:"";position:absolute;top:50%;width:1rem;height:1rem;background:white;border:3px solid var(--accent);transform:translate(-50%,-50%)}
+.vfp-line:after {left:100%;background:var(--accent);transform:translate(-50%,-50%) rotate(45deg)}
+.vfp-scale span {position:absolute;top:1.55rem;transform:translateX(-50%)}
+.vfp-scale span:before {content:"";position:absolute;left:50%;top:-1.45rem;width:1px;height:.6rem;background:currentColor}
+.vfp-key {justify-content:start;gap:4rem;font-size:max(.94rem,14px);color:var(--text-2)}
+.vfp-key div {position:relative;padding-left:1.75rem}
+.vfp-key div:before {content:"";position:absolute;left:0;top:.2em;width:.8rem;height:.8rem;border:2px solid var(--accent);background:white}
+.vfp-key div:last-child:before {transform:rotate(45deg);background:var(--accent)}
+.vfp-key strong {display:block;margin-top:.35rem;font-size:max(1.2rem,18px);font-weight:600;color:#3b3e40}
+.vfp-key div:last-child strong {color:var(--accent)}
+@media (prefers-reduced-motion:no-preference) {
+  .vfp-line {transition:width .35s ease}
+}

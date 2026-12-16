@@ -1,0 +1,19 @@
+.vfn{display:grid;grid-template-columns:2fr 1fr;gap:var(--gap)}
+.vfn-map,.vfn-info,.vfn-options button{background:var(--card);border-radius:var(--r-sm)}
+.vfn-map{display:grid;align-items:center;padding:1.75rem 0}
+.vfn-map div{position:relative}
+.vfn-map img{display:block;width:100%;height:auto}
+.vfn-map button{position:absolute;background:transparent;border:1.5px solid transparent;border-radius:.5rem;cursor:pointer;transition:.2s}
+.vfn-map button.selected{border-color:var(--accent);background:#de500014}
+.vfn-map button:after{content:'';position:absolute;top:15%;right:10%;width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);border:2px solid white;box-shadow:0 0 0 .28rem #c0430029}
+@media(prefers-reduced-motion:no-preference){.vfn-map button:after{animation:vfn-dot 2s infinite alternate ease-in-out}@keyframes vfn-dot{to{box-shadow:0 0 0 .55rem #c0430005}}}
+.vfn-side,.vfn-options,.vfn-info{display:flex;flex-direction:column;gap:var(--gap)}
+.vfn-options button,.vfn-info a{display:flex;align-items:center;gap:1rem;font:600 1.125rem/1.35 Inter,sans-serif;color:inherit;text-align:left}
+.vfn-options button{padding:1.25rem 1.5rem;cursor:pointer;border:none}
+.vfn-options small{font-size:.875rem;color:var(--text-2)}
+.vfn-options button[aria-pressed=true]{background:#fbe7dc;color:var(--accent)}
+.vfn-options button[aria-pressed=true] small{color:inherit}
+.vfn-info{flex:1;padding:1.5rem;justify-content:space-between;gap:1.5rem;min-height:12rem}
+.vfn-info a{color:var(--accent);font-size:1rem;justify-content:space-between}
+.vfn-info a:hover{text-decoration:underline}
+.vfn-info .ic{width:1rem;height:1rem}
